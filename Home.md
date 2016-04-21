@@ -7,5 +7,5 @@ This is where everything relating to the Bounty Board is documented.
 * [[Season]]
 
 ### [[Role]]
-* [[Officer]]
+* [[Officer|Officer (Role)]]
 * [[User]]
