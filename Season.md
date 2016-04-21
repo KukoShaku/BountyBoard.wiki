@@ -1,0 +1,2 @@
+Seasons can be in a few states. Past season, current, and future.
+A season is a time span with a bunch of [[achievements]] associated with it. Once a season has begun, all achievements assigned to that season remains the same till the next season is created.
