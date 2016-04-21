@@ -12,7 +12,7 @@ This is where everything relating to the Bounty Board is documented.
 
 
 ## Future plans
-UI * - I'm naked, help me, I'm naked
+* UI - I'm naked, help me, I'm naked
 * Integrations - with the outside world so people can capture their own events
 * Slack - Everybody loves slack, lets have a go!
 * Canned achievements - Starter kits.
