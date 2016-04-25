@@ -10,7 +10,8 @@ This is where everything relating to the Bounty Board is documented.
 * [[Officer|Officer (Role)]]
 * [[User]]
 
-### [[User UI]]
+### [[User Interface]]
+* [[User]]
 
 ## Future plans
 * UI - I'm naked, help me, I'm naked
